@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Aravinth Natarajan — Technical Lead, Data & AI Engineering, Observability" />
+  <title>Aravinth Natarajan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-brand">Aravinth Natarajan</a>
+      <button id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#accomplishments">Work</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#volunteering">Volunteering</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- Hero -->
+    <section id="hero">
+      <div class="container hero-content" data-animate>
+        <h1>Aravinth Natarajan</h1>
+        <p class="hero-title">Technical Lead &middot; Data &amp; AI Engineering &middot; Observability</p>
+        <p class="hero-tagline">I build data infrastructure that scales to thousands of devices, ships observability pipelines, and saves companies real money.</p>
+        <div class="hero-actions">
+          <a href="https://www.linkedin.com/in/aravinth-natarajan/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">LinkedIn &#8599;</a>
+          <a href="#accomplishments" class="btn btn-secondary">View My Work &#8595;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+      <div class="container" data-animate>
+        <h2 class="section-title">About</h2>
+        <p class="about-text">I'm a Technical Manager with 12+ years building data platforms and observability systems at Viasat. I lead a cross-functional team delivering infrastructure that moves telemetry data at scale — from 4,000+ network devices to cloud-native pipelines on GCP. Outside of work, I mentor engineers, fund students through college, and believe great infrastructure should be invisible.</p>
+      </div>
+    </section>
+
+    <!-- Accomplishments -->
+    <section id="accomplishments">
+      <div class="container" data-animate>
+        <h2 class="section-title">Key Accomplishments</h2>
+        <div class="stat-grid">
+          <div class="stat-card">
+            <span class="stat-metric">$570K+</span>
+            <p class="stat-desc">Annual savings via Snowplow Community Edition migration ($300K) and Splunk pipeline-level intelligent filtering ($270K)</p>
+          </div>
+          <div class="stat-card">
+            <span class="stat-metric">4,000+</span>
+            <p class="stat-desc">Network devices monitored in real-time via a self-service SNMP / gNMI / Telegraf / Kafka data collection platform</p>
+          </div>
+          <div class="stat-card">
+            <span class="stat-metric">OTel Pipeline</span>
+            <p class="stat-desc">Unified observability pipeline using Bindplane and OpenTelemetry, streaming logs and metrics into GCP Logging &amp; Monitoring</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+      <div class="container" data-animate>
+        <h2 class="section-title">Skills</h2>
+        <div class="skills-list">
+          <div class="skill-group">
+            <h3 class="skill-group-label">Observability</h3>
+            <div class="skill-tags">
+              <span class="skill-tag">OpenTelemetry</span>
+              <span class="skill-tag">Bindplane</span>
+              <span class="skill-tag">GCP Logging &amp; Monitoring</span>
+              <span class="skill-tag">Splunk</span>
+              <span class="skill-tag">rsyslog</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <h3 class="skill-group-label">Data Platforms</h3>
+            <div class="skill-tags">
+              <span class="skill-tag">Snowplow</span>
+              <span class="skill-tag">Apache Kafka</span>
+              <span class="skill-tag">GCP Data Engineering</span>
+              <span class="skill-tag">AWS</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <h3 class="skill-group-label">Network Telemetry</h3>
+            <div class="skill-tags">
+              <span class="skill-tag">gNMI</span>
+              <span class="skill-tag">OpenConfig</span>
+              <span class="skill-tag">SNMP</span>
+              <span class="skill-tag">Telegraf</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <h3 class="skill-group-label">Languages &amp; Cloud</h3>
+            <div class="skill-tags">
+              <span class="skill-tag">Python</span>
+              <span class="skill-tag">Go (Golang)</span>
+              <span class="skill-tag">GCP</span>
+              <span class="skill-tag">AWS</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience">
+      <div class="container" data-animate>
+        <h2 class="section-title">Experience</h2>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <h3 class="timeline-role">Technical Lead &mdash; Data &amp; AI Engineering</h3>
+              <p class="timeline-company">Viasat &middot; 2022 &ndash; Present</p>
+              <ul class="timeline-bullets">
+                <li>Lead a 6-person team building data platforms and observability infrastructure for satellite network operations</li>
+                <li>Delivered $570K+ in annual cost savings through strategic tooling migrations and pipeline optimizations</li>
+                <li>Architected a self-service real-time telemetry collection system for 4,000+ network devices using SNMP, gNMI, Telegraf, and Kafka</li>
+              </ul>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <h3 class="timeline-role">Senior Engineer &mdash; Data Platform</h3>
+              <p class="timeline-company">Viasat &middot; 2017 &ndash; 2022</p>
+              <ul class="timeline-bullets">
+                <li>Built and scaled foundational data pipeline infrastructure supporting multiple engineering teams</li>
+                <li>Facilitated a 4-year internship program onboarding 50+ college graduates into engineering roles</li>
+                <li>Participated in technical hiring across multiple engineering cycles</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications -->
+    <section id="certifications">
+      <div class="container" data-animate>
+        <h2 class="section-title">Certifications</h2>
+        <div class="cert-grid">
+          <div class="cert-card">
+            <span class="cert-icon">&#9729;</span>
+            <h3 class="cert-name">GCP Cloud Digital Leader</h3>
+            <p class="cert-issuer">Google Cloud</p>
+          </div>
+          <div class="cert-card">
+            <span class="cert-icon">&#128225;</span>
+            <h3 class="cert-name">OpenTelemetry Certified</h3>
+            <p class="cert-issuer">CNCF</p>
+          </div>
+          <div class="cert-card">
+            <span class="cert-icon">&#129302;</span>
+            <h3 class="cert-name">Claude AI</h3>
+            <p class="cert-issuer">Anthropic</p>
+          </div>
+          <div class="cert-card">
+            <span class="cert-icon">&#128260;</span>
+            <h3 class="cert-name">Certified Scrum Master</h3>
+            <p class="cert-issuer">Scrum Alliance</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Volunteering -->
+    <section id="volunteering">
+      <div class="container" data-animate>
+        <h2 class="section-title">Volunteering</h2>
+        <div class="story-cards">
+          <div class="story-card">
+            <h3 class="story-title">Team Everest NGO &mdash; 5 Years</h3>
+            <p class="story-body">Raised funds to cover full educational expenses for 4 financially disadvantaged students, helping them complete their college degrees. Five consecutive years of sustained fundraising impact.</p>
+          </div>
+          <div class="story-card">
+            <h3 class="story-title">Viasat Space for Good India &mdash; 2025</h3>
+            <p class="story-body">Mentored one of 8 finalists selected from over 1,000 applicants in a program that funds space-related social impact projects across India.</p>
+          </div>
+        </div>
+        <ul class="volunteer-list">
+          <li>Virtual mentoring: Spoken English coaching, Bridge program for college students</li>
+          <li>Company CSR: Beach cleaning, old-age home visits, blood donation drives</li>
+          <li>Facilitated 4-year internship program onboarding 50+ graduates at Viasat</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <div class="container contact-inner" data-animate>
+        <h2 class="section-title">Contact</h2>
+        <p class="contact-tagline">Open to senior data engineering and platform leadership roles.</p>
+        <div class="contact-links">
+          <a href="https://www.linkedin.com/in/aravinth-natarajan/" target="_blank" rel="noopener noreferrer" class="contact-link">
+            <span class="contact-link-label">LinkedIn</span>
+            <span class="contact-link-url">linkedin.com/in/aravinth-natarajan</span>
+          </a>
+          <a href="https://github.com/aravinth91" target="_blank" rel="noopener noreferrer" class="contact-link">
+            <span class="contact-link-label">GitHub</span>
+            <span class="contact-link-url">github.com/aravinth91</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <p>&copy; 2026 Aravinth Natarajan &middot; Built with HTML, CSS &amp; JavaScript</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
